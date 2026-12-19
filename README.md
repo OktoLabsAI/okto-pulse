@@ -19,6 +19,8 @@
   <a href="https://github.com/OktoLabsAI/okto-pulse-core"><img src="https://img.shields.io/badge/core-okto--pulse--core-6f42c1" alt="Core repository"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-oktolabsai-okto-pulse-67cedac7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-oktolabsai-okto-pulse-67cedac7)
+
 ---
 
 ## Table of Contents
